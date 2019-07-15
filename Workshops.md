@@ -1,3 +1,6 @@
+<p align="center">
+    <img src="https://ci6.googleusercontent.com/proxy/MtK_z0TMLOS9E4xIFbtAfRj0ebk7SZseW5dhu0nFuMtDxuw1-mBY-VzFGndccbl6TniFMv8fiCjY_fzqcN7hhQMbv2cVsTQu=s0-d-e1-ft#https://wakandaconforever.com/email/content-shuri.jpg">
+</p>
 
 ## Gaming/Animation
 - [Beginner: Code.org Minecraft Edition](https://studio.code.org/s/mc/stage/1/puzzle/1)
