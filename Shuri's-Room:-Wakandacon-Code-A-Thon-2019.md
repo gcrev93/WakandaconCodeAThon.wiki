@@ -7,8 +7,8 @@ Welcome to Shuri's Room, hosted by Gabrielle Crevecoeur [(@NoWaySheCodes)](www.n
 ### How it works:
 1. Get a workshop booklet
     - Your booklet will be used to track the number of workshops you come
-2. Select a focus
-    - Below you will see 4 major technology focuses. Choose one that interests you and choose a workshop that fits your level.
+2. Go to the [Workshop Tab](https://github.com/gcrev93/WakandaconCodeAThon/wiki/Workshops)
+    - You will see 4 major technology focuses. Choose one that interests you and choose a workshop that fits your level.
     - Don't feel like you need to stick to one focus; feel free to hop around
 3. Complete a workshop!
     - Do as many workshops as you would like
