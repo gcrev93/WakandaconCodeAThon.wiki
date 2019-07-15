@@ -3,7 +3,7 @@
 </p>
 
 ## Gaming/Animation
-- [Beginner: Code.org Minecraft Edition](https://studio.code.org/s/mc/stage/1/puzzle/1) {:target="_blank"}
+- [Beginner: Code.org Minecraft Edition](https://studio.code.org/s/mc/stage/1/puzzle/1)
     - Drag and Drop Programming
 - [Beginner: Code.org Arcade Edition](https://arcade.makecode.com/)
     - Drag and Drop Programming
