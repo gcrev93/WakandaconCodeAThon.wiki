@@ -4,6 +4,8 @@
 
 Welcome to **Shuri's Room**, hosted by Gabrielle Crevecoeur [(_@NoWaySheCodes_)](www.nowayshecodes.com) ! The purpose of this room is for people of all ages and skill level to come in and learn something new. These workshops are self-led and are meant to allow you to work on your own time. Best part is, the more workshops you do, the more prizes you can get (try to do enough to get you raffle tickets for the BIG prizes).
 
+**Also.. are you interested in hearing about job opportunities with our tech sponsors? Fill out the survey** [**here**](https://forms.gle/mFkEtQuvb2ztzfnRA)!
+
 ### How it works:
 1. Get a workshop booklet
     - Your booklet will be used to track the number of workshops you come
