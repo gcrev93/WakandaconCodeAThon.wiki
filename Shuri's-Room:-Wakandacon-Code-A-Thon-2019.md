@@ -7,8 +7,8 @@ Welcome to **Shuri's Room**, hosted by Gabrielle Crevecoeur [(_@NoWaySheCodes_)]
 **Also.. are you interested in hearing about job opportunities with our tech sponsors? Fill out the survey** [**here**](https://forms.gle/mFkEtQuvb2ztzfnRA)!
 
 ### How it works:
-1. Get a workshop booklet
-    - Your booklet will be used to track the number of workshops you come
+1. Get a workshop table
+    - Your table will be used to track the number of workshops you come
 2. Go to the <a href="https://github.com/gcrev93/WakandaconCodeAThon/wiki/Workshops" target="_blank" >Workshops Tab</a>
     - You will see 4 major technology focuses. Choose one that interests you and choose a workshop that fits your level.
     - Don't feel like you need to stick to one focus; feel free to hop around
