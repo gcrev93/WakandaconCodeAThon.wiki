@@ -8,6 +8,8 @@
 - [Beginner: Code.org Arcade Edition](https://arcade.makecode.com/)
     - Drag and Drop Programming
     - Start with **Chase The Pizza**
+- [Intermediate: Dance Party](https://studio.code.org/s/dance/stage/1/puzzle/1)
+    - Drag and Drop Programming
 - [Pro: CodeinGame](https://www.codingame.com/training)
     - Choose programming language of choice
     - Choose any puzzle you want
