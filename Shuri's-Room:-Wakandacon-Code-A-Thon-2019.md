@@ -19,6 +19,16 @@ Welcome to **Shuri's Room**, hosted by Gabrielle Crevecoeur [(_@NoWaySheCodes_)]
 _Please note: Many of the workshop links do require you to sign up **(EVERYTHING IS FREE)**. But having an account will allow you to revisit workshops you like after the conference._
 
 ### Rewards:
+Turn in your stamps to win prizes!
+1 stamp : Cool Pen or Sticker
+2 stamps: Sunglasses or 1 raffle ticket
+3 stamps: Water bottle, Bag or 2 raffle tickets
+4 stamps: FB Glass cup or 3 raffle tickets
+
+Turn in raffle tickets to win BIG prizes such as:
+- A Keurig Mini
+- A Firestick TV
+- A JBL Waterproof speaker
 
 Feel free to ask volunteers if you have any questions about the content below.
 
