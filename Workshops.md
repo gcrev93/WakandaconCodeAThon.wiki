@@ -16,6 +16,10 @@
     - Every 2 puzzles is a stamp
 
 ## Web
+- [Beginner: Code Dragon](https://codedragon.org/learn)	
+    - Drag and Drop Programming	
+    - Must do at least 3 of the Introduction workshops + 1 CSS	
+    - Completing all gets you 2 stamps
 - [Intermediate Pt I: Codecademy](https://www.codecademy.com/learn/make-a-website)
     - HTML+CSS Programming
     - There are 4 lessons. Each lesson is worth a stamp
